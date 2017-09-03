@@ -1,0 +1,1 @@
+This is a fork from https://github.com/kokole/SteamItemDropIdler , I compiled it for you guys. :) have fun idling !
